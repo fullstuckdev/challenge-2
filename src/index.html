@@ -388,27 +388,52 @@
       </div>
 
       <div class="w-full flex flex-col gap-6">
+        <!-- Industry Tabs -->
         <div class="flex flex-col gap-3">
-          <div class="flex gap-1.5 items-center">
-            <div class="bg-[#ff623e] w-1 h-6 rounded-full"></div>
-            <p class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#fdfdfd]">Fintech</p>
-          </div>
-          <div class="flex gap-1.5 items-center">
-            <div class="bg-[#535862] w-1 h-6 rounded-full"></div>
-            <p class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#535862]">E-Commerce</p>
-          </div>
-          <div class="flex gap-1.5 items-center">
-            <div class="bg-[#535862] w-1 h-6 rounded-full"></div>
-            <p class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#535862]">Healtcare</p>
-          </div>
+          <button class="industry-tab flex gap-2 items-center" data-industry="fintech" onclick="switchIndustry('fintech')">
+            <div class="industry-indicator bg-[#ff623e] w-1 h-8 rounded-full"></div>
+            <p class="industry-label font-['Quicksand'] font-bold text-base leading-[34px] text-[#fdfdfd]">Fintech</p>
+          </button>
+          <button class="industry-tab flex gap-2 items-center" data-industry="ecommerce" onclick="switchIndustry('ecommerce')">
+            <div class="industry-indicator bg-[#535862] w-1 h-8 rounded-full"></div>
+            <p class="industry-label font-['Quicksand'] font-bold text-base leading-[34px] text-[#535862]">E-Commerce</p>
+          </button>
+          <button class="industry-tab flex gap-2 items-center" data-industry="healthcare" onclick="switchIndustry('healthcare')">
+            <div class="industry-indicator bg-[#535862] w-1 h-8 rounded-full"></div>
+            <p class="industry-label font-['Quicksand'] font-bold text-base leading-[34px] text-[#535862]">Healthcare</p>
+          </button>
         </div>
 
+        <!-- Industry Content -->
         <div class="flex flex-col gap-5">
-          <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#fdfdfd]">
-            We build secure, scalable, and compliant fintech solutions — from digital wallets to core banking systems — tailored to modern financial needs.
-          </p>
-          <div class="h-[200px] rounded-xl overflow-hidden">
-            <img src="https://www.figma.com/api/mcp/asset/f5ea0aba-413d-4a2a-9176-d6401a1e4b37" alt="Fintech" class="w-full h-full object-cover">
+          <!-- Fintech Content (default) -->
+          <div class="industry-content" data-industry="fintech">
+            <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#fdfdfd] mb-5">
+              We build secure, scalable, and compliant fintech solutions — from digital wallets to core banking systems — tailored to modern financial needs.
+            </p>
+            <div class="h-[200px] rounded-xl overflow-hidden">
+              <img src="https://www.figma.com/api/mcp/asset/82f8d4d5-6359-4e66-b0ed-4fa308411c72" alt="Fintech" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+          <!-- E-Commerce Content -->
+          <div class="industry-content hidden" data-industry="ecommerce">
+            <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#fdfdfd] mb-5">
+              Boost your online sales with fast, reliable platforms designed for seamless shopping experiences, inventory management, and payment integration.
+            </p>
+            <div class="h-[200px] rounded-xl overflow-hidden">
+              <img src="https://www.figma.com/api/mcp/asset/d1993e07-c0ee-4b9a-92f9-709f67501774" alt="E-Commerce" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+          <!-- Healthcare Content -->
+          <div class="industry-content hidden" data-industry="healthcare">
+            <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#fdfdfd] mb-5">
+              Empowering healthcare providers with digital solutions that improve patient care, ensure data privacy, and streamline operational workflows.
+            </p>
+            <div class="h-[200px] rounded-xl overflow-hidden">
+              <img src="https://www.figma.com/api/mcp/asset/daf6fcd2-31f5-4223-9fd8-5ff0a6bc4771" alt="Healthcare" class="w-full h-full object-cover">
+            </div>
           </div>
         </div>
       </div>
@@ -841,6 +866,43 @@
         const menu = document.getElementById('mobileMenu');
         menu.classList.add('hidden');
         document.body.style.overflow = 'auto'; // Restore scrolling
+      }
+
+      // Industry tab switcher
+      function switchIndustry(industry) {
+        // Hide all content
+        const allContents = document.querySelectorAll('.industry-content');
+        allContents.forEach(content => {
+          content.classList.add('hidden');
+        });
+
+        // Show selected content
+        const selectedContent = document.querySelector(`.industry-content[data-industry="${industry}"]`);
+        if (selectedContent) {
+          selectedContent.classList.remove('hidden');
+        }
+
+        // Reset all tabs
+        const allTabs = document.querySelectorAll('.industry-tab');
+        allTabs.forEach(tab => {
+          const indicator = tab.querySelector('.industry-indicator');
+          const label = tab.querySelector('.industry-label');
+          indicator.classList.remove('bg-[#ff623e]');
+          indicator.classList.add('bg-[#535862]');
+          label.classList.remove('text-[#fdfdfd]');
+          label.classList.add('text-[#535862]');
+        });
+
+        // Activate selected tab
+        const selectedTab = document.querySelector(`.industry-tab[data-industry="${industry}"]`);
+        if (selectedTab) {
+          const indicator = selectedTab.querySelector('.industry-indicator');
+          const label = selectedTab.querySelector('.industry-label');
+          indicator.classList.remove('bg-[#535862]');
+          indicator.classList.add('bg-[#ff623e]');
+          label.classList.remove('text-[#535862]');
+          label.classList.add('text-[#fdfdfd]');
+        }
       }
     </script>
 
