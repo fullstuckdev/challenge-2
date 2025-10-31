@@ -22,7 +22,7 @@
         </div>
         <span class="text-[21.333px] font-semibold font-['Outfit'] leading-8 text-white">Your Logo</span>
       </div>
-      <button class="w-6 h-6">
+      <button class="w-6 h-6" onclick="openMenu()">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <line x1="3" y1="12" x2="21" y2="12"></line>
           <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -30,6 +30,42 @@
         </svg>
       </button>
     </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobileMenu" class="fixed inset-0 bg-black z-50 hidden">
+      <!-- Header with Close Button -->
+      <header class="flex items-center justify-between px-4 py-6">
+        <div class="flex gap-2 items-center">
+          <div class="w-[26.3px] h-[28.855px] relative">
+            <svg viewBox="0 0 27 29" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+              <path d="M0 0H17.4V22.6H0V0Z" fill="#CC4E32"/>
+              <path d="M8.9 6.3H26.3V28.9H8.9V6.3Z" fill="#CC4E32"/>
+            </svg>
+          </div>
+          <span class="text-[21.333px] font-semibold font-['Outfit'] leading-8 text-white">Your Logo</span>
+        </div>
+        <button class="w-6 h-6" onclick="closeMenu()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+
+      <!-- Menu Items -->
+      <nav class="flex flex-col gap-3 px-4 mt-4">
+        <a href="#about" class="font-['Quicksand'] font-semibold text-sm leading-7 text-[#fdfdfd] py-2" onclick="closeMenu()">About</a>
+        <a href="#service" class="font-['Quicksand'] font-semibold text-sm leading-7 text-[#fdfdfd] py-2" onclick="closeMenu()">Service</a>
+        <a href="#portfolio" class="font-['Quicksand'] font-semibold text-sm leading-7 text-[#fdfdfd] py-2" onclick="closeMenu()">Porfolio</a>
+        <a href="#testimonials" class="font-['Quicksand'] font-semibold text-sm leading-7 text-[#fdfdfd] py-2" onclick="closeMenu()">Testimonials</a>
+        <a href="#faq" class="font-['Quicksand'] font-semibold text-sm leading-7 text-[#fdfdfd] py-2" onclick="closeMenu()">FAQ</a>
+
+        <!-- CTA Button -->
+        <button class="bg-[#ff623e] text-white font-bold text-sm leading-7 rounded-full h-11 flex items-center justify-center shadow-[inset_4px_4px_4px_0px_rgba(255,255,255,0.25)] mt-4" onclick="closeMenu()">
+          Let's Talk
+        </button>
+      </nav>
+    </div>
 
     <!-- Hero Section -->
     <section class="px-4 py-12">
@@ -124,98 +160,122 @@
         <div class="absolute left-5 top-7 w-0.5 h-[590px] bg-[#252b37]"></div>
 
         <!-- Step 1 -->
-        <div class="flex gap-3 items-center relative z-10">
+        <div class="flex gap-3 items-start relative z-10 process-item">
           <div class="bg-[#ff623e] rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0">
             <span class="font-['Quicksand'] font-bold text-xs leading-6 text-white">1</span>
           </div>
-          <div class="flex-1 bg-[#0a0d12] border border-[#181d27] rounded-2xl p-4 flex items-start justify-between">
-            <div class="flex flex-col gap-1">
-              <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#fdfdfd]">Discovery & Consultation</h3>
-              <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#a4a7ae]">Understand Your Needs & Goals</p>
-            </div>
-            <svg class="w-6 h-6 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="18 15 12 9 6 15"></polyline>
-            </svg>
+          <div class="flex-1 bg-[#0a0d12] border border-[#181d27] rounded-2xl p-4">
+            <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+              <div class="flex flex-col gap-1 flex-1">
+                <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#fdfdfd]">Discovery & Consultation</h3>
+                <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                  <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#a4a7ae]">Understand Your Needs & Goals</p>
+                </div>
+              </div>
+              <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="18 15 12 9 6 15"></polyline>
+              </svg>
+            </button>
           </div>
         </div>
 
         <!-- Step 2 -->
-        <div class="flex gap-3 items-center relative z-10">
+        <div class="flex gap-3 items-start relative z-10 process-item">
           <div class="bg-[#ff623e] rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0">
             <span class="font-['Quicksand'] font-bold text-xs leading-6 text-white">2</span>
           </div>
-          <div class="flex-1 bg-[#0a0d12] border border-[#181d27] rounded-2xl p-4 flex items-start justify-between">
-            <div class="flex flex-col gap-1">
-              <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#fdfdfd]">Planning & Strategy</h3>
-              <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#a4a7ae]">Build a Clear, Scalable Roadmap</p>
-            </div>
-            <svg class="w-6 h-6 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="18 15 12 9 6 15"></polyline>
-            </svg>
+          <div class="flex-1 bg-[#0a0d12] border border-[#181d27] rounded-2xl p-4">
+            <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+              <div class="flex flex-col gap-1 flex-1">
+                <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#fdfdfd]">Planning & Strategy</h3>
+                <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                  <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#a4a7ae]">Build a Clear, Scalable Roadmap</p>
+                </div>
+              </div>
+              <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="18 15 12 9 6 15"></polyline>
+              </svg>
+            </button>
           </div>
         </div>
 
         <!-- Step 3 -->
-        <div class="flex gap-3 items-center relative z-10">
+        <div class="flex gap-3 items-start relative z-10 process-item">
           <div class="bg-[#ff623e] rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0">
             <span class="font-['Quicksand'] font-bold text-xs leading-6 text-white">3</span>
           </div>
-          <div class="flex-1 bg-[#0a0d12] border border-[#181d27] rounded-2xl p-4 flex items-start justify-between">
-            <div class="flex flex-col gap-1">
-              <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#fdfdfd]">Design & Prototyping</h3>
-              <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#a4a7ae]">Craft UX That Converts</p>
-            </div>
-            <svg class="w-6 h-6 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="18 15 12 9 6 15"></polyline>
-            </svg>
+          <div class="flex-1 bg-[#0a0d12] border border-[#181d27] rounded-2xl p-4">
+            <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+              <div class="flex flex-col gap-1 flex-1">
+                <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#fdfdfd]">Design & Prototyping</h3>
+                <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                  <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#a4a7ae]">Craft UX That Converts</p>
+                </div>
+              </div>
+              <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="18 15 12 9 6 15"></polyline>
+              </svg>
+            </button>
           </div>
         </div>
 
         <!-- Step 4 -->
-        <div class="flex gap-3 items-center relative z-10">
+        <div class="flex gap-3 items-start relative z-10 process-item">
           <div class="bg-[#ff623e] rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0">
             <span class="font-['Quicksand'] font-bold text-xs leading-6 text-white">4</span>
           </div>
-          <div class="flex-1 bg-[#0a0d12] border border-[#181d27] rounded-2xl p-4 flex items-start justify-between">
-            <div class="flex flex-col gap-1">
-              <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#fdfdfd]">Development & Implementation</h3>
-              <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#a4a7ae]">Deliver With Speed & Precision</p>
-            </div>
-            <svg class="w-6 h-6 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="18 15 12 9 6 15"></polyline>
-            </svg>
+          <div class="flex-1 bg-[#0a0d12] border border-[#181d27] rounded-2xl p-4">
+            <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+              <div class="flex flex-col gap-1 flex-1">
+                <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#fdfdfd]">Development & Implementation</h3>
+                <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                  <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#a4a7ae]">Deliver With Speed & Precision</p>
+                </div>
+              </div>
+              <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="18 15 12 9 6 15"></polyline>
+              </svg>
+            </button>
           </div>
         </div>
 
         <!-- Step 5 -->
-        <div class="flex gap-3 items-center relative z-10">
+        <div class="flex gap-3 items-start relative z-10 process-item">
           <div class="bg-[#ff623e] rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0">
             <span class="font-['Quicksand'] font-bold text-xs leading-6 text-white">5</span>
           </div>
-          <div class="flex-1 bg-[#0a0d12] border border-[#181d27] rounded-2xl p-4 flex items-start justify-between">
-            <div class="flex flex-col gap-1">
-              <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#fdfdfd]">Testing & Optimization</h3>
-              <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#a4a7ae]">Ensure Quality at Every Step</p>
-            </div>
-            <svg class="w-6 h-6 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="18 15 12 9 6 15"></polyline>
-            </svg>
+          <div class="flex-1 bg-[#0a0d12] border border-[#181d27] rounded-2xl p-4">
+            <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+              <div class="flex flex-col gap-1 flex-1">
+                <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#fdfdfd]">Testing & Optimization</h3>
+                <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                  <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#a4a7ae]">Ensure Quality at Every Step</p>
+                </div>
+              </div>
+              <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="18 15 12 9 6 15"></polyline>
+              </svg>
+            </button>
           </div>
         </div>
 
         <!-- Step 6 -->
-        <div class="flex gap-3 items-center relative z-10">
+        <div class="flex gap-3 items-start relative z-10 process-item">
           <div class="bg-[#ff623e] rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0">
             <span class="font-['Quicksand'] font-bold text-xs leading-6 text-white">6</span>
           </div>
-          <div class="flex-1 bg-[#0a0d12] border border-[#181d27] rounded-2xl p-4 flex items-start justify-between">
-            <div class="flex flex-col gap-1">
-              <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#fdfdfd]">Launch & Growth</h3>
-              <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#a4a7ae]">Scale, Measure & Improve Continuously</p>
-            </div>
-            <svg class="w-6 h-6 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="18 15 12 9 6 15"></polyline>
-            </svg>
+          <div class="flex-1 bg-[#0a0d12] border border-[#181d27] rounded-2xl p-4">
+            <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+              <div class="flex flex-col gap-1 flex-1">
+                <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#fdfdfd]">Launch & Growth</h3>
+                <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                  <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#a4a7ae]">Scale, Measure & Improve Continuously</p>
+                </div>
+              </div>
+              <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="18 15 12 9 6 15"></polyline>
+              </svg>
+            </button>
           </div>
         </div>
       </div>
@@ -750,6 +810,38 @@
           firstVerticalLine.style.opacity = '0'; // Hide vertical line = minus
         }
       });
+
+      // Our Process accordion toggle
+      function toggleProcess(button) {
+        const content = button.querySelector('.process-content');
+        const icon = button.querySelector('.process-icon');
+
+        // Check if currently open
+        const isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+
+        if (isOpen) {
+          // Close - chevron points down
+          content.style.maxHeight = '0px';
+          icon.classList.add('rotate-180');
+        } else {
+          // Open - chevron points up
+          content.style.maxHeight = content.scrollHeight + 'px';
+          icon.classList.remove('rotate-180');
+        }
+      }
+
+      // Mobile menu functions
+      function openMenu() {
+        const menu = document.getElementById('mobileMenu');
+        menu.classList.remove('hidden');
+        document.body.style.overflow = 'hidden'; // Prevent scrolling
+      }
+
+      function closeMenu() {
+        const menu = document.getElementById('mobileMenu');
+        menu.classList.add('hidden');
+        document.body.style.overflow = 'auto'; // Restore scrolling
+      }
     </script>
 
   </body>
