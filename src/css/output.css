@@ -385,9 +385,6 @@
   .w-\[361px\] {
     width: 361px;
   }
-  .w-auto {
-    width: auto;
-  }
   .w-full {
     width: 100%;
   }
@@ -406,9 +403,6 @@
   }
   .rotate-180 {
     rotate: 180deg;
-  }
-  .transform {
-    transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
   }
   .resize-none {
     resize: none;
@@ -496,6 +490,9 @@
   .border-\[\#252b37\] {
     border-color: #252b37;
   }
+  .border-\[\#e5e7eb\] {
+    border-color: #e5e7eb;
+  }
   .bg-\[\#0a0d12\] {
     background-color: #0a0d12;
   }
@@ -507,6 +504,12 @@
   }
   .bg-\[\#cc4e32\] {
     background-color: #cc4e32;
+  }
+  .bg-\[\#e5e7eb\] {
+    background-color: #e5e7eb;
+  }
+  .bg-\[\#f9fafb\] {
+    background-color: #f9fafb;
   }
   .bg-\[\#ff623e\] {
     background-color: #ff623e;
@@ -680,6 +683,15 @@
     --tw-tracking: -0.72px;
     letter-spacing: -0.72px;
   }
+  .text-\[\#0a0d12\] {
+    color: #0a0d12;
+  }
+  .text-\[\#4b5563\] {
+    color: #4b5563;
+  }
+  .text-\[\#6b7280\] {
+    color: #6b7280;
+  }
   .text-\[\#535862\] {
     color: #535862;
   }
@@ -711,8 +723,11 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
-  .opacity-50 {
-    opacity: 50%;
+  .opacity-70 {
+    opacity: 70%;
+  }
+  .mix-blend-darken {
+    mix-blend-mode: darken;
   }
   .mix-blend-luminosity {
     mix-blend-mode: luminosity;
@@ -777,26 +792,6 @@
   syntax: "*";
   inherits: false;
   initial-value: 0;
-}
-@property --tw-rotate-x {
-  syntax: "*";
-  inherits: false;
-}
-@property --tw-rotate-y {
-  syntax: "*";
-  inherits: false;
-}
-@property --tw-rotate-z {
-  syntax: "*";
-  inherits: false;
-}
-@property --tw-skew-x {
-  syntax: "*";
-  inherits: false;
-}
-@property --tw-skew-y {
-  syntax: "*";
-  inherits: false;
 }
 @property --tw-border-style {
   syntax: "*";
@@ -895,11 +890,6 @@
       --tw-translate-x: 0;
       --tw-translate-y: 0;
       --tw-translate-z: 0;
-      --tw-rotate-x: initial;
-      --tw-rotate-y: initial;
-      --tw-rotate-z: initial;
-      --tw-skew-x: initial;
-      --tw-skew-y: initial;
       --tw-border-style: solid;
       --tw-leading: initial;
       --tw-font-weight: initial;
