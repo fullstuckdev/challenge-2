@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Tech Partner for Smarter Growth</title>
+    <link rel="stylesheet" href="./css/output.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Outfit:wght@600&display=swap" rel="stylesheet">
+    <style>
+      @keyframes marquee {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      .logos-marquee {
+        animation: marquee 30s linear infinite;
+      }
+
+      .logos-marquee:hover {
+        animation-play-state: paused;
+      }
+
+      .logos-marquee img {
+        filter: grayscale(100%) brightness(0.5) contrast(1.2);
+        opacity: 0.6;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-black font-['Quicksand'] antialiased">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 backdrop-blur-lg bg-white/90">
+      <div class="w-full mx-auto px-4 lg:max-w-[1280px] lg:px-[140px] flex items-center justify-between py-6">
+        <div class="flex gap-2 items-center">
+          <div class="w-[26.3px] h-[28.855px] relative">
+            <svg viewBox="0 0 27 29" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+              <path d="M0 0H17.4V22.6H0V0Z" fill="#CC4E32"/>
+              <path d="M8.9 6.3H26.3V28.9H8.9V6.3Z" fill="#CC4E32"/>
+            </svg>
+          </div>
+          <span class="text-[21.333px] lg:text-[24px] font-semibold font-['Outfit'] leading-8 lg:leading-9 text-black">Your Logo</span>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex gap-3 items-center">
+          <a href="#about" class="font-['Quicksand'] font-semibold text-base leading-[30px] text-[#0a0d12] px-4 py-2 rounded-full hover:bg-black/10 transition-colors">About</a>
+          <a href="#service" class="font-['Quicksand'] font-semibold text-base leading-[30px] text-[#0a0d12] px-4 py-2 rounded-full hover:bg-black/10 transition-colors">Service</a>
+          <a href="#portfolio" class="font-['Quicksand'] font-semibold text-base leading-[30px] text-[#0a0d12] px-4 py-2 rounded-full hover:bg-black/10 transition-colors">Projects</a>
+          <a href="#testimonials" class="font-['Quicksand'] font-semibold text-base leading-[30px] text-[#0a0d12] px-4 py-2 rounded-full hover:bg-black/10 transition-colors">Testimonials</a>
+          <a href="#faq" class="font-['Quicksand'] font-semibold text-base leading-[30px] text-[#0a0d12] px-4 py-2 rounded-full hover:bg-black/10 transition-colors">FAQ</a>
+        </nav>
+
+        <button class="hidden lg:flex bg-[#ff623e] text-white font-bold text-sm leading-7 rounded-full h-11 lg:h-[44px] px-6 lg:w-[197px] items-center justify-center shadow-[inset_4px_4px_4px_0px_rgba(255,255,255,0.25)] hover:bg-[#ff7a56] transition-colors">
+          Let's Talk
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button class="w-6 h-6 lg:hidden" onclick="openMenu()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobileMenu" class="fixed inset-0 bg-white z-50 hidden lg:hidden">
+      <!-- Header with Close Button -->
+      <header class="flex items-center justify-between px-4 py-6">
+        <div class="flex gap-2 items-center">
+          <div class="w-[26.3px] h-[28.855px] relative">
+            <svg viewBox="0 0 27 29" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+              <path d="M0 0H17.4V22.6H0V0Z" fill="#CC4E32"/>
+              <path d="M8.9 6.3H26.3V28.9H8.9V6.3Z" fill="#CC4E32"/>
+            </svg>
+          </div>
+          <span class="text-[21.333px] font-semibold font-['Outfit'] leading-8 text-black">Your Logo</span>
+        </div>
+        <button class="w-6 h-6" onclick="closeMenu()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+
+      <!-- Menu Items -->
+      <nav class="flex flex-col gap-3 px-4 mt-4">
+        <a href="#about" class="font-['Quicksand'] font-semibold text-sm leading-7 text-[#0a0d12] py-2" onclick="closeMenu()">About</a>
+        <a href="#service" class="font-['Quicksand'] font-semibold text-sm leading-7 text-[#0a0d12] py-2" onclick="closeMenu()">Service</a>
+        <a href="#portfolio" class="font-['Quicksand'] font-semibold text-sm leading-7 text-[#0a0d12] py-2" onclick="closeMenu()">Porfolio</a>
+        <a href="#testimonials" class="font-['Quicksand'] font-semibold text-sm leading-7 text-[#0a0d12] py-2" onclick="closeMenu()">Testimonials</a>
+        <a href="#faq" class="font-['Quicksand'] font-semibold text-sm leading-7 text-[#0a0d12] py-2" onclick="closeMenu()">FAQ</a>
+
+        <!-- CTA Button -->
+        <button class="bg-[#ff623e] text-white font-bold text-sm leading-7 rounded-full h-11 w-[150px] flex items-center justify-center shadow-[inset_4px_4px_4px_0px_rgba(255,255,255,0.25)] mt-4" onclick="closeMenu()">
+          Let's Talk
+        </button>
+      </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="px-4 lg:px-0 py-12 lg:py-20">
+      <div class="w-full mx-auto px-4 lg:max-w-[1280px] lg:px-[140px]">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:gap-10">
+          <!-- Hero Text -->
+          <div class="flex flex-col gap-10 lg:gap-10 lg:flex-1">
+            <div class="flex flex-col gap-2 lg:gap-2">
+              <h1 class="font-['Quicksand'] font-bold text-4xl lg:text-[56px] leading-[44px] lg:leading-[68px] tracking-[-0.72px] lg:tracking-[-1.12px] text-[#0a0d12]">
+                Your Tech Partner for <span class="text-[#ff6c37]">Smarter Growth</span>
+              </h1>
+              <p class="font-['Quicksand'] font-semibold text-base lg:text-xl leading-[30px] lg:leading-[34px] text-[#0a0d12]">
+                We deliver tailored IT solutions to help you scale with speed and confidence.
+              </p>
+            </div>
+            <button class="bg-[#ff623e] text-white font-bold text-sm lg:text-base leading-7 lg:leading-[30px] rounded-full h-11 lg:h-[48px] w-full lg:w-[200px] flex items-center justify-center shadow-[inset_4px_4px_4px_0px_rgba(255,255,255,0.25)] lg:tracking-[-0.32px]">
+              Let's Talk
+            </button>
+          </div>
+
+          <!-- Hero Image -->
+          <div class="relative w-full lg:flex-1 h-[391px] lg:h-[600px] mt-8 lg:mt-0 rounded-2xl overflow-hidden">
+            <img src="./image.svg" alt="Hero" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company Logos Section -->
+    <section class="flex flex-col items-center py-0 lg:py-0">
+      <p class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#0a0d12] text-center px-4 lg:px-0">
+        Trusted by Global Innovators & Leading Brands
+      </p>
+      <div class="h-[128px] lg:h-[200px] w-full overflow-hidden relative">
+        <div class="logos-marquee flex gap-12 items-center py-10">
+          <!-- First set of logos -->
+          <div class="flex gap-12 items-center flex-shrink-0">
+            <img src="https://www.figma.com/api/mcp/asset/07c04edb-9e31-45f6-8f73-c00c27e77cb4" alt="Adobe" class="h-[34px] lg:h-[48px] w-[94.208px] lg:w-[133px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/565d024c-f60f-4bcc-b447-5e0c147a3f57" alt="Upwork" class="h-[34px] lg:h-[48px] w-[80.75px] lg:w-[114px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/5dc07c97-1fe9-4fee-a0d0-ce6813802dbe" alt="Zoom" class="h-[34px] lg:h-[48px] w-[69.417px] lg:w-[98px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/d9228283-56bc-4b94-a995-3a4ed1885e39" alt="Company" class="h-[34px] lg:h-[48px] w-[107.667px] lg:w-[152px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/f277d806-8ef1-41f8-900f-60f1888c9767" alt="Databricks" class="h-[34px] lg:h-[48px] w-[126.083px] lg:w-[178px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/a77da9b4-e357-4dc4-9095-0b5d384aec49" alt="Airbnb" class="h-[34px] lg:h-[48px] w-[90.667px] lg:w-[128px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/249de1a3-303a-4391-ae29-b405278f9f0f" alt="Dropbox" class="h-[34px] lg:h-[48px] w-[115.458px] lg:w-[163px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/a1c966a9-49e2-43c8-9d01-dcc862a60763" alt="PayPal" class="h-[34px] lg:h-[48px] w-[101.292px] lg:w-[143px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/7a728256-904d-4c67-87e7-7c67db9d41ad" alt="Netflix" class="h-[34px] lg:h-[48px] w-[78.625px] lg:w-[111px] mix-blend-luminosity object-contain">
+          </div>
+          <!-- Duplicate set for seamless loop -->
+          <div class="flex gap-12 items-center flex-shrink-0">
+            <img src="https://www.figma.com/api/mcp/asset/07c04edb-9e31-45f6-8f73-c00c27e77cb4" alt="Adobe" class="h-[34px] lg:h-[48px] w-[94.208px] lg:w-[133px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/565d024c-f60f-4bcc-b447-5e0c147a3f57" alt="Upwork" class="h-[34px] lg:h-[48px] w-[80.75px] lg:w-[114px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/5dc07c97-1fe9-4fee-a0d0-ce6813802dbe" alt="Zoom" class="h-[34px] lg:h-[48px] w-[69.417px] lg:w-[98px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/d9228283-56bc-4b94-a995-3a4ed1885e39" alt="Company" class="h-[34px] lg:h-[48px] w-[107.667px] lg:w-[152px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/f277d806-8ef1-41f8-900f-60f1888c9767" alt="Databricks" class="h-[34px] lg:h-[48px] w-[126.083px] lg:w-[178px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/a77da9b4-e357-4dc4-9095-0b5d384aec49" alt="Airbnb" class="h-[34px] lg:h-[48px] w-[90.667px] lg:w-[128px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/249de1a3-303a-4391-ae29-b405278f9f0f" alt="Dropbox" class="h-[34px] lg:h-[48px] w-[115.458px] lg:w-[163px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/a1c966a9-49e2-43c8-9d01-dcc862a60763" alt="PayPal" class="h-[34px] lg:h-[48px] w-[101.292px] lg:w-[143px] mix-blend-luminosity object-contain">
+            <img src="https://www.figma.com/api/mcp/asset/7a728256-904d-4c67-87e7-7c67db9d41ad" alt="Netflix" class="h-[34px] lg:h-[48px] w-[78.625px] lg:w-[111px] mix-blend-luminosity object-contain">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="px-4 lg:px-0 py-20 lg:py-20 flex flex-col gap-6 items-center">
+      <div class="w-full mx-auto px-4 lg:max-w-[1280px] lg:px-[140px]">
+        <div class="text-center flex flex-col gap-3 lg:gap-2">
+          <h2 class="font-['Quicksand'] font-bold text-[28px] lg:text-[56px] leading-[38px] lg:leading-[68px] tracking-[-0.56px] lg:tracking-[-1.12px] text-[#0a0d12]">
+            End-to-End IT Solutions That Drive Results
+          </h2>
+          <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#666666]">
+            From strategy to execution, we deliver solutions that grow your business.
+          </p>
+        </div>
+
+        <div class="w-full flex flex-col lg:flex-row gap-4 lg:gap-[20px] mt-6 lg:mt-[64px]">
+          <div class="flex gap-4 lg:contents">
+            <div class="flex-1 bg-white border border-[#e5e5e5] rounded-full h-[172.5px] lg:w-[275px] lg:h-[275px] flex flex-col gap-1.5 items-center justify-center p-4 text-center shadow-sm">
+              <p class="font-['Quicksand'] font-bold text-4xl lg:text-[56px] leading-[44px] lg:leading-[68px] tracking-[-0.72px] lg:tracking-[-1.12px] text-[#ff623e]">50+</p>
+              <p class="font-['Quicksand'] font-semibold text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12]">Projects Completed</p>
+            </div>
+            <div class="flex-1 bg-white border border-[#e5e5e5] rounded-full h-[172.5px] lg:w-[275px] lg:h-[275px] flex flex-col gap-1.5 items-center justify-center p-4 text-center shadow-sm">
+              <p class="font-['Quicksand'] font-bold text-4xl lg:text-[56px] leading-[44px] lg:leading-[68px] tracking-[-0.72px] lg:tracking-[-1.12px] text-[#ff623e]">5+</p>
+              <p class="font-['Quicksand'] font-semibold text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12]">Years of Experience</p>
+            </div>
+          </div>
+          <div class="flex gap-4 lg:contents">
+            <div class="flex-1 bg-white border border-[#e5e5e5] rounded-full h-[172.5px] lg:w-[275px] lg:h-[275px] flex flex-col gap-1.5 items-center justify-center p-4 text-center shadow-sm">
+              <p class="font-['Quicksand'] font-bold text-4xl lg:text-[56px] leading-[44px] lg:leading-[68px] tracking-[-0.72px] lg:tracking-[-1.12px] text-[#ff623e]">10+</p>
+              <p class="font-['Quicksand'] font-semibold text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12]">Industry Verticals</p>
+            </div>
+            <div class="flex-1 bg-white border border-[#e5e5e5] rounded-full h-[172.5px] lg:w-[275px] lg:h-[275px] flex flex-col gap-1.5 items-center justify-center p-4 text-center shadow-sm">
+              <p class="font-['Quicksand'] font-bold text-4xl lg:text-[56px] leading-[44px] lg:leading-[68px] tracking-[-0.72px] lg:tracking-[-1.12px] text-[#ff623e]">100%</p>
+              <p class="font-['Quicksand'] font-semibold text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12]">Client Satisfaction</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Process Section -->
+    <section class="px-4 lg:px-0 py-10 lg:py-20 flex flex-col gap-6 items-center">
+      <div class="w-full mx-auto px-4 lg:max-w-[1280px] lg:px-[140px]">
+        <div class="text-center flex flex-col gap-3 lg:gap-[11px]">
+          <h2 class="font-['Quicksand'] font-bold text-[28px] lg:text-[40px] leading-[38px] lg:leading-[56px] tracking-[-0.56px] lg:tracking-[-0.8px] text-[#0a0d12]">
+            Our Process
+          </h2>
+          <p class="font-['Quicksand'] font-medium text-sm lg:text-lg leading-7 lg:leading-[32px] text-[#666666]">
+            Clear steps. Smart execution. Results you can count on.
+          </p>
+        </div>
+
+        <div class="w-full flex flex-col gap-4 lg:gap-4 relative mt-6 lg:mt-[64px]">
+          <!-- Mobile layout -->
+          <div class="flex flex-col gap-4 lg:hidden relative">
+            <!-- Vertical line for mobile -->
+            <div class="absolute left-5 top-7 w-0.5 h-[calc(100%-56px)] bg-[#e5e5e5]"></div>
+
+            <!-- Step 1 Mobile -->
+            <div class="flex gap-3 items-start relative z-10">
+              <div class="bg-[#ff623e] rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0">
+                <span class="font-['Quicksand'] font-bold text-xs leading-6 text-white">1</span>
+              </div>
+              <div class="flex-1 bg-white border border-[#e5e5e5] rounded-2xl p-4 shadow-sm">
+                <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+                  <div class="flex flex-col gap-1 flex-1">
+                    <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#0a0d12]">Discovery & Consultation</h3>
+                    <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                      <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#666666]">Understand Your Needs & Goals</p>
+                    </div>
+                  </div>
+                  <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="18 15 12 9 6 15"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Steps 2-6 Mobile -->
+            <div class="flex gap-3 items-start relative z-10">
+              <div class="bg-[#ff623e] rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0">
+                <span class="font-['Quicksand'] font-bold text-xs leading-6 text-white">2</span>
+              </div>
+              <div class="flex-1 bg-white border border-[#e5e5e5] rounded-2xl p-4 shadow-sm">
+                <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+                  <div class="flex flex-col gap-1 flex-1">
+                    <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#0a0d12]">Planning & Strategy</h3>
+                    <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                      <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#666666]">Build a Clear, Scalable Roadmap</p>
+                    </div>
+                  </div>
+                  <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="18 15 12 9 6 15"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex gap-3 items-start relative z-10">
+              <div class="bg-[#ff623e] rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0">
+                <span class="font-['Quicksand'] font-bold text-xs leading-6 text-white">3</span>
+              </div>
+              <div class="flex-1 bg-white border border-[#e5e5e5] rounded-2xl p-4 shadow-sm">
+                <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+                  <div class="flex flex-col gap-1 flex-1">
+                    <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#0a0d12]">Design & Prototyping</h3>
+                    <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                      <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#666666]">Craft UX That Converts</p>
+                    </div>
+                  </div>
+                  <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="18 15 12 9 6 15"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex gap-3 items-start relative z-10">
+              <div class="bg-[#ff623e] rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0">
+                <span class="font-['Quicksand'] font-bold text-xs leading-6 text-white">4</span>
+              </div>
+              <div class="flex-1 bg-white border border-[#e5e5e5] rounded-2xl p-4 shadow-sm">
+                <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+                  <div class="flex flex-col gap-1 flex-1">
+                    <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#0a0d12]">Development & Implementation</h3>
+                    <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                      <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#666666]">Deliver With Speed & Precision</p>
+                    </div>
+                  </div>
+                  <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="18 15 12 9 6 15"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex gap-3 items-start relative z-10">
+              <div class="bg-[#ff623e] rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0">
+                <span class="font-['Quicksand'] font-bold text-xs leading-6 text-white">5</span>
+              </div>
+              <div class="flex-1 bg-white border border-[#e5e5e5] rounded-2xl p-4 shadow-sm">
+                <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+                  <div class="flex flex-col gap-1 flex-1">
+                    <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#0a0d12]">Testing & Optimization</h3>
+                    <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                      <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#666666]">Ensure Quality at Every Step</p>
+                    </div>
+                  </div>
+                  <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="18 15 12 9 6 15"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex gap-3 items-start relative z-10">
+              <div class="bg-[#ff623e] rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0">
+                <span class="font-['Quicksand'] font-bold text-xs leading-6 text-white">6</span>
+              </div>
+              <div class="flex-1 bg-white border border-[#e5e5e5] rounded-2xl p-4 shadow-sm">
+                <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+                  <div class="flex flex-col gap-1 flex-1">
+                    <h3 class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-[#0a0d12]">Launch & Growth</h3>
+                    <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                      <p class="font-['Quicksand'] font-medium text-sm leading-7 text-[#666666]">Scale, Measure & Improve Continuously</p>
+                    </div>
+                  </div>
+                  <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="18 15 12 9 6 15"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Desktop Layout with Zigzag -->
+          <div class="hidden lg:block relative">
+            <!-- Vertical line -->
+            <div class="absolute left-1/2 -translate-x-1/2 top-[34px] w-px h-[calc(100%-68px)] bg-[#e5e5e5] z-0"></div>
+
+            <div class="flex flex-col gap-4">
+              <!-- Step 1 Desktop -->
+              <div class="grid grid-cols-[1fr_48px_1fr] gap-6 items-center">
+                <div class="process-item bg-white border border-[#e5e5e5] rounded-2xl p-6 shadow-sm">
+                  <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+                    <div class="flex flex-col gap-1 flex-1">
+                      <h3 class="font-['Quicksand'] font-bold text-xl leading-[34px] text-[#0a0d12]">Discovery & Consultation</h3>
+                      <div class="process-content max-h-96 overflow-hidden transition-all duration-300">
+                        <p class="font-['Quicksand'] font-medium text-base leading-[30px] text-[#666666]">Understand Your Needs & Goals</p>
+                      </div>
+                    </div>
+                    <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="18 15 12 9 6 15"></polyline>
+                    </svg>
+                  </button>
+                </div>
+                <div class="bg-[#ff623e] rounded-full w-12 h-12 flex items-center justify-center z-10">
+                  <span class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-white">1</span>
+                </div>
+                <div class="opacity-0"></div>
+              </div>
+
+              <!-- Step 2 Desktop -->
+              <div class="grid grid-cols-[1fr_48px_1fr] gap-6 items-center">
+                <div class="opacity-0"></div>
+                <div class="bg-[#ff623e] rounded-full w-12 h-12 flex items-center justify-center z-10">
+                  <span class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-white">2</span>
+                </div>
+                <div class="process-item bg-white border border-[#e5e5e5] rounded-2xl p-6 shadow-sm">
+                  <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+                    <div class="flex flex-col gap-1 flex-1">
+                      <h3 class="font-['Quicksand'] font-bold text-xl leading-[34px] text-[#0a0d12]">Planning & Strategy</h3>
+                      <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                        <p class="font-['Quicksand'] font-medium text-base leading-[30px] text-[#666666]">Build a Clear, Scalable Roadmap</p>
+                      </div>
+                    </div>
+                    <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="18 15 12 9 6 15"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Step 3 Desktop -->
+              <div class="grid grid-cols-[1fr_48px_1fr] gap-6 items-center">
+                <div class="process-item bg-white border border-[#e5e5e5] rounded-2xl p-6 shadow-sm">
+                  <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+                    <div class="flex flex-col gap-1 flex-1">
+                      <h3 class="font-['Quicksand'] font-bold text-xl leading-[34px] text-[#0a0d12]">Design & Prototyping</h3>
+                      <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                        <p class="font-['Quicksand'] font-medium text-base leading-[30px] text-[#666666]">Craft UX That Converts</p>
+                      </div>
+                    </div>
+                    <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="18 15 12 9 6 15"></polyline>
+                    </svg>
+                  </button>
+                </div>
+                <div class="bg-[#ff623e] rounded-full w-12 h-12 flex items-center justify-center z-10">
+                  <span class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-white">3</span>
+                </div>
+                <div class="opacity-0"></div>
+              </div>
+
+              <!-- Step 4 Desktop -->
+              <div class="grid grid-cols-[1fr_48px_1fr] gap-6 items-center">
+                <div class="opacity-0"></div>
+                <div class="bg-[#ff623e] rounded-full w-12 h-12 flex items-center justify-center z-10">
+                  <span class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-white">4</span>
+                </div>
+                <div class="process-item bg-white border border-[#e5e5e5] rounded-2xl p-6 shadow-sm">
+                  <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+                    <div class="flex flex-col gap-1 flex-1">
+                      <h3 class="font-['Quicksand'] font-bold text-xl leading-[34px] text-[#0a0d12]">Development & Implementation</h3>
+                      <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                        <p class="font-['Quicksand'] font-medium text-base leading-[30px] text-[#666666]">Deliver With Speed & Precision</p>
+                      </div>
+                    </div>
+                    <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="18 15 12 9 6 15"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Step 5 Desktop -->
+              <div class="grid grid-cols-[1fr_48px_1fr] gap-6 items-center">
+                <div class="process-item bg-white border border-[#e5e5e5] rounded-2xl p-6 shadow-sm">
+                  <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+                    <div class="flex flex-col gap-1 flex-1">
+                      <h3 class="font-['Quicksand'] font-bold text-xl leading-[34px] text-[#0a0d12]">Testing & Optimization</h3>
+                      <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                        <p class="font-['Quicksand'] font-medium text-base leading-[30px] text-[#666666]">Ensure Quality at Every Step</p>
+                      </div>
+                    </div>
+                    <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="18 15 12 9 6 15"></polyline>
+                    </svg>
+                  </button>
+                </div>
+                <div class="bg-[#ff623e] rounded-full w-12 h-12 flex items-center justify-center z-10">
+                  <span class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-white">5</span>
+                </div>
+                <div class="opacity-0"></div>
+              </div>
+
+              <!-- Step 6 Desktop -->
+              <div class="grid grid-cols-[1fr_48px_1fr] gap-6 items-center">
+                <div class="opacity-0"></div>
+                <div class="bg-[#ff623e] rounded-full w-12 h-12 flex items-center justify-center z-10">
+                  <span class="font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] text-white">6</span>
+                </div>
+                <div class="process-item bg-white border border-[#e5e5e5] rounded-2xl p-6 shadow-sm">
+                  <button class="process-button flex items-start justify-between w-full text-left" onclick="toggleProcess(this)">
+                    <div class="flex flex-col gap-1 flex-1">
+                      <h3 class="font-['Quicksand'] font-bold text-xl leading-[34px] text-[#0a0d12]">Launch & Growth</h3>
+                      <div class="process-content max-h-0 overflow-hidden transition-all duration-300">
+                        <p class="font-['Quicksand'] font-medium text-base leading-[30px] text-[#666666]">Scale, Measure & Improve Continuously</p>
+                      </div>
+                    </div>
+                    <svg class="process-icon w-6 h-6 flex-shrink-0 transition-transform duration-300 rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="18 15 12 9 6 15"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="px-4 lg:px-0 py-10 lg:py-20 flex flex-col gap-10 items-center">
+      <div class="w-full mx-auto px-4 lg:max-w-[1280px] lg:px-[140px]">
+        <div class="text-center flex flex-col gap-3 lg:gap-2">
+          <h2 class="font-['Quicksand'] font-semibold text-[28px] lg:text-[56px] leading-[38px] lg:leading-[68px] lg:tracking-[-1.12px] text-[#0a0d12]">
+            Smart IT Solutions That Grow With You
+          </h2>
+          <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#666666]">
+            Tailored tech to boost efficiency, security, and results.
+          </p>
+        </div>
+
+        <div class="w-full flex flex-col lg:grid lg:grid-cols-3 gap-10 lg:gap-x-5 lg:gap-y-10 mt-10 lg:mt-[64px]">
+          <!-- Web Development -->
+          <div class="bg-white border border-[#e5e5e5] rounded-2xl pt-12 pb-5 px-5 lg:px-6 lg:pb-6 relative shadow-sm">
+            <img src="https://www.figma.com/api/mcp/asset/0a65356b-e91e-40d3-b48b-1f9303af15e7" alt="Web Development" class="absolute left-5 lg:left-6 top-[-21px] w-[51.2px] h-[51.2px] lg:w-[64px] lg:h-[64px] lg:top-[-32px]">
+            <div class="flex flex-col gap-1 lg:gap-2">
+              <h3 class="font-['Quicksand'] font-bold text-base lg:text-xl leading-[30px] lg:leading-[34px] tracking-[-0.32px] lg:tracking-[-0.4px] text-[#0a0d12]">Web Development</h3>
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#666666]">Build fast, scalable, and SEO-friendly websites.</p>
+            </div>
+          </div>
+
+          <!-- Mobile App Development -->
+          <div class="bg-white border border-[#e5e5e5] rounded-2xl pt-12 pb-5 px-5 lg:px-6 lg:pb-6 relative shadow-sm">
+            <img src="https://www.figma.com/api/mcp/asset/ee99f3fb-8e37-4fb5-a01d-15d8f143c95d" alt="Mobile App" class="absolute left-5 lg:left-6 top-[-21px] w-[51.2px] h-[51.2px] lg:w-[64px] lg:h-[64px] lg:top-[-32px]">
+            <div class="flex flex-col gap-1 lg:gap-2">
+              <h3 class="font-['Quicksand'] font-bold text-base lg:text-xl leading-[30px] lg:leading-[34px] tracking-[-0.32px] lg:tracking-[-0.4px] text-[#0a0d12]">Mobile App Development</h3>
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#666666]">Native & cross-platform apps tailored to user needs.</p>
+            </div>
+          </div>
+
+          <!-- UI/UX Design -->
+          <div class="bg-white border border-[#e5e5e5] rounded-2xl pt-12 pb-5 px-5 lg:px-6 lg:pb-6 relative shadow-sm">
+            <img src="https://www.figma.com/api/mcp/asset/18ef3ce6-2d6d-40aa-b2b5-40f755f7c754" alt="UI/UX" class="absolute left-5 lg:left-6 top-[-21px] w-[51.2px] h-[51.2px] lg:w-[64px] lg:h-[64px] lg:top-[-32px]">
+            <div class="flex flex-col gap-1 lg:gap-2">
+              <h3 class="font-['Quicksand'] font-bold text-base lg:text-xl leading-[30px] lg:leading-[34px] tracking-[-0.32px] lg:tracking-[-0.4px] text-[#0a0d12]">UI/UX Design</h3>
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#666666]">Delight users with intuitive and beautiful interfaces</p>
+            </div>
+          </div>
+
+          <!-- Cloud Solutions -->
+          <div class="bg-white border border-[#e5e5e5] rounded-2xl pt-12 pb-5 px-5 lg:px-6 lg:pb-6 relative shadow-sm">
+            <img src="https://www.figma.com/api/mcp/asset/a71b9e07-c341-473a-87a0-5c21fe3a053e" alt="Cloud" class="absolute left-5 lg:left-6 top-[-21px] w-[51.2px] h-[51.2px] lg:w-[64px] lg:h-[64px] lg:top-[-32px]">
+            <div class="flex flex-col gap-1 lg:gap-2">
+              <h3 class="font-['Quicksand'] font-bold text-base lg:text-xl leading-[30px] lg:leading-[34px] tracking-[-0.32px] lg:tracking-[-0.4px] text-[#0a0d12]">Cloud Solutions</h3>
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#666666]">Secure and flexible cloud infrastructure for your growth.</p>
+            </div>
+          </div>
+
+          <!-- Software Development -->
+          <div class="bg-white border border-[#e5e5e5] rounded-2xl pt-12 pb-5 px-5 lg:px-6 lg:pb-6 relative shadow-sm">
+            <img src="https://www.figma.com/api/mcp/asset/cdb14a8f-9965-4f3d-84ed-ea39c5e87aa2" alt="Software" class="absolute left-5 lg:left-6 top-[-21px] w-[51.2px] h-[51.2px] lg:w-[64px] lg:h-[64px] lg:top-[-32px]">
+            <div class="flex flex-col gap-1 lg:gap-2">
+              <h3 class="font-['Quicksand'] font-bold text-base lg:text-xl leading-[30px] lg:leading-[34px] tracking-[-0.32px] lg:tracking-[-0.4px] text-[#0a0d12]">Software Development</h3>
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#666666]">Custom solutions built around your business logic.</p>
+            </div>
+          </div>
+
+          <!-- IT Infrastructure -->
+          <div class="bg-white border border-[#e5e5e5] rounded-2xl pt-12 pb-5 px-5 lg:px-6 lg:pb-6 relative shadow-sm">
+            <img src="https://www.figma.com/api/mcp/asset/3b4a4287-9526-4791-b4e1-66c526a051e8" alt="Infrastructure" class="absolute left-5 lg:left-6 top-[-21px] w-[51.2px] h-[51.2px] lg:w-[64px] lg:h-[64px] lg:top-[-32px]">
+            <div class="flex flex-col gap-1 lg:gap-2">
+              <h3 class="font-['Quicksand'] font-bold text-base lg:text-xl leading-[30px] lg:leading-[34px] tracking-[-0.32px] lg:tracking-[-0.4px] text-[#0a0d12]">IT Infrastructure</h3>
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#666666]">Scale your backend with reliable tech foundations.</p>
+            </div>
+          </div>
+
+          <!-- Cybersecurity -->
+          <div class="bg-white border border-[#e5e5e5] rounded-2xl pt-12 pb-5 px-5 lg:px-6 lg:pb-6 relative shadow-sm">
+            <img src="https://www.figma.com/api/mcp/asset/4184b051-13a3-4541-957f-89ec381735c8" alt="Cybersecurity" class="absolute left-5 lg:left-6 top-[-21px] w-[51.2px] h-[51.2px] lg:w-[64px] lg:h-[64px] lg:top-[-32px]">
+            <div class="flex flex-col gap-1 lg:gap-2">
+              <h3 class="font-['Quicksand'] font-bold text-base lg:text-xl leading-[30px] lg:leading-[34px] tracking-[-0.32px] lg:tracking-[-0.4px] text-[#0a0d12]">Cybersecurity Services</h3>
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#666666]">Stay protected with enterprise-grade security.</p>
+            </div>
+          </div>
+
+          <!-- QA Solutions -->
+          <div class="bg-white border border-[#e5e5e5] rounded-2xl pt-12 pb-5 px-5 lg:px-6 lg:pb-6 relative shadow-sm">
+            <img src="https://www.figma.com/api/mcp/asset/247ded2c-5a78-43ff-9f8a-549f56d29423" alt="QA" class="absolute left-5 lg:left-6 top-[-21px] w-[51.2px] h-[51.2px] lg:w-[64px] lg:h-[64px] lg:top-[-32px]">
+            <div class="flex flex-col gap-1 lg:gap-2">
+              <h3 class="font-['Quicksand'] font-bold text-base lg:text-xl leading-[30px] lg:leading-[34px] tracking-[-0.32px] lg:tracking-[-0.4px] text-[#0a0d12]">QA Solutions</h3>
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#666666]">Ensure performance with rigorous testing frameworks.</p>
+            </div>
+          </div>
+
+          <!-- IT Consulting & Support -->
+          <div class="bg-white border border-[#e5e5e5] rounded-2xl pt-12 pb-5 px-5 lg:px-6 lg:pb-6 relative shadow-sm">
+            <img src="https://www.figma.com/api/mcp/asset/0b253d80-3ba8-44d5-9fac-237129038c65" alt="Consulting" class="absolute left-5 lg:left-6 top-[-21px] w-[51.2px] h-[51.2px] lg:w-[64px] lg:h-[64px] lg:top-[-32px]">
+            <div class="flex flex-col gap-1 lg:gap-2">
+              <h3 class="font-['Quicksand'] font-bold text-base lg:text-xl leading-[30px] lg:leading-[34px] tracking-[-0.32px] lg:tracking-[-0.4px] text-[#0a0d12]">IT Consulting & Support</h3>
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#666666]">Make smarter tech decisions with expert guidance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Built for Your Industry -->
+    <section class="px-4 lg:px-0 py-10 lg:py-20 flex flex-col gap-6 items-center">
+      <div class="w-full mx-auto px-4 lg:max-w-[1280px] lg:px-[140px]">
+        <div class="flex flex-col gap-3 lg:gap-2">
+          <h2 class="font-['Quicksand'] font-bold text-[32px] lg:text-[56px] leading-[42px] lg:leading-[68px] tracking-[-0.64px] lg:tracking-[-1.12px] text-[#0a0d12]">
+            Built for Your Industry
+          </h2>
+          <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#666666]">
+            We've helped companies across industries launch smarter, faster, and more securely.
+          </p>
+        </div>
+
+        <div class="w-full flex flex-col lg:flex-row gap-6 lg:gap-10 mt-6 lg:mt-[64px]">
+          <!-- Industry Tabs -->
+          <div class="flex flex-col gap-3 lg:gap-[58px] lg:w-[256px]">
+            <button class="industry-tab flex gap-2 lg:gap-3 items-center" data-industry="fintech" onclick="switchIndustry('fintech')">
+              <div class="industry-indicator bg-[#ff623e] w-1 h-8 rounded-full"></div>
+              <p class="industry-label font-['Quicksand'] font-bold text-base lg:text-xl leading-[34px] text-[#0a0d12]">Fintech</p>
+            </button>
+            <button class="industry-tab flex gap-2 lg:gap-3 items-center" data-industry="ecommerce" onclick="switchIndustry('ecommerce')">
+              <div class="industry-indicator bg-[#535862] w-1 h-8 rounded-full"></div>
+              <p class="industry-label font-['Quicksand'] font-bold text-base lg:text-xl leading-[34px] text-[#535862]">E-Commerce</p>
+            </button>
+            <button class="industry-tab flex gap-2 lg:gap-3 items-center" data-industry="healthcare" onclick="switchIndustry('healthcare')">
+              <div class="industry-indicator bg-[#535862] w-1 h-8 rounded-full"></div>
+              <p class="industry-label font-['Quicksand'] font-bold text-base lg:text-xl leading-[34px] text-[#535862]">Healthcare</p>
+            </button>
+          </div>
+
+          <!-- Industry Content -->
+          <div class="flex flex-col gap-5 lg:flex-1">
+            <!-- Fintech Content (default) -->
+            <div class="industry-content" data-industry="fintech">
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] mb-5 lg:mb-[21px]">
+                We build secure, scalable, and compliant fintech solutions — from digital wallets to core banking systems — tailored to modern financial needs.
+              </p>
+              <div class="h-[200px] lg:h-[351px] rounded-xl overflow-hidden">
+                <img src="https://www.figma.com/api/mcp/asset/82f8d4d5-6359-4e66-b0ed-4fa308411c72" alt="Fintech" class="w-full h-full object-cover">
+              </div>
+            </div>
+
+            <!-- E-Commerce Content -->
+            <div class="industry-content hidden" data-industry="ecommerce">
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] mb-5 lg:mb-[21px]">
+                Boost your online sales with fast, reliable platforms designed for seamless shopping experiences, inventory management, and payment integration.
+              </p>
+              <div class="h-[200px] lg:h-[351px] rounded-xl overflow-hidden">
+                <img src="https://www.figma.com/api/mcp/asset/d1993e07-c0ee-4b9a-92f9-709f67501774" alt="E-Commerce" class="w-full h-full object-cover">
+              </div>
+            </div>
+
+            <!-- Healthcare Content -->
+            <div class="industry-content hidden" data-industry="healthcare">
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] mb-5 lg:mb-[21px]">
+                Empowering healthcare providers with digital solutions that improve patient care, ensure data privacy, and streamline operational workflows.
+              </p>
+              <div class="h-[200px] lg:h-[351px] rounded-xl overflow-hidden">
+                <img src="https://www.figma.com/api/mcp/asset/daf6fcd2-31f5-4223-9fd8-5ff0a6bc4771" alt="Healthcare" class="w-full h-full object-cover">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="px-4 lg:px-0 py-10 lg:py-20 flex flex-col items-center">
+      <div class="w-full mx-auto px-4 lg:max-w-[1280px] lg:px-[140px]">
+        <div class="text-center flex flex-col gap-3 lg:gap-[11px]">
+          <h2 class="font-['Quicksand'] font-bold text-[28px] lg:text-[40px] leading-[38px] lg:leading-[56px] tracking-[-0.56px] lg:tracking-[-0.8px] text-[#0a0d12]">
+            From Vision to Launch! Projects We're Proud Of
+          </h2>
+          <p class="font-['Quicksand'] font-medium text-sm lg:text-lg leading-7 lg:leading-[32px] text-[#666666]">
+            Take a closer look at our recent work powering startups, enterprises, and everything in between.
+          </p>
+        </div>
+
+        <div class="w-full flex flex-col lg:grid lg:grid-cols-3 gap-5 lg:gap-5 mt-6 lg:mt-[64px]">
+          <div class="flex flex-col gap-3">
+            <div class="w-full aspect-square lg:w-[373px] lg:h-[373px] rounded-2xl overflow-hidden">
+              <img src="https://www.figma.com/api/mcp/asset/3eb1bc49-6669-495d-8574-baee30f1fcb8" alt="Portfolio 1" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col">
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#ff623e]">Landing Page</p>
+              <p class="font-['Quicksand'] font-bold text-base lg:text-xl leading-[30px] lg:leading-[34px] text-[#0a0d12]">Portofolio 1</p>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <div class="w-full aspect-square lg:w-[373px] lg:h-[373px] rounded-2xl overflow-hidden">
+              <img src="https://www.figma.com/api/mcp/asset/05d7740f-0700-40ee-935e-794816559d0a" alt="Portfolio 2" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col">
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#ff623e]">Landing Page</p>
+              <p class="font-['Quicksand'] font-bold text-base lg:text-xl leading-[30px] lg:leading-[34px] text-[#0a0d12]">Portofolio 2</p>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <div class="w-full aspect-square lg:w-[373px] lg:h-[373px] rounded-2xl overflow-hidden">
+              <img src="https://www.figma.com/api/mcp/asset/46ca8ac8-e5c6-4d80-b863-d920ae0f58dd" alt="Portfolio 3" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col">
+              <p class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#ff623e]">Landing Page</p>
+              <p class="font-['Quicksand'] font-bold text-base lg:text-xl leading-[30px] lg:leading-[34px] text-[#0a0d12]">Portofolio 3</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-10 lg:py-20 flex flex-col gap-12 lg:gap-[80px] items-center overflow-visible">
+      <div class="text-center flex flex-col gap-16 w-full">
+        <div class="flex flex-col gap-3 lg:gap-[11px]">
+          <h2 class="font-['Quicksand'] font-bold text-[28px] lg:text-[40px] leading-[38px] lg:leading-[56px] tracking-[-0.56px] lg:tracking-[-0.8px] text-[#0a0d12]">
+            What Partners Say About Working With Us
+          </h2>
+          <p class="font-['Quicksand'] font-medium text-sm lg:text-lg leading-7 lg:leading-[32px] text-[#666666]">
+            Trusted voices. Real experiences. Proven results.
+          </p>
+        </div>
+      </div>
+
+      <!-- Testimonials Carousel Wrapper -->
+      <div class="w-full relative px-4 lg:px-0">
+        <!-- Mobile/Desktop Carousel -->
+        <div class="testimonial-carousel-container overflow-visible relative">
+          <div id="testimonialCarousel" class="flex transition-transform duration-500 ease-out gap-5" style="will-change: transform;">
+            <!-- Card 1 - John Lee -->
+            <div class="testimonial-card flex-shrink-0 w-[361px] lg:w-[594px] bg-white border border-[#e5e5e5] rounded-2xl pt-6 pb-12 px-6 relative shadow-sm">
+              <svg class="absolute left-[27px] top-[-40px] w-20 h-20" viewBox="0 0 24 24" fill="none">
+                <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" fill="#ff623e"/>
+              </svg>
+              <div class="flex flex-col gap-3 lg:gap-3 items-center">
+                <div class="flex gap-1">
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <p class="font-['Quicksand'] font-semibold text-sm lg:text-lg leading-7 lg:leading-[32px] text-[#0a0d12] text-center">
+                  "Working with this team was a game-changer for our project. They understood our vision and turned it into reality efficiently and effectively."
+                </p>
+              </div>
+              <div class="flex flex-col items-center gap-0 mt-6">
+                <p class="font-['Quicksand'] font-semibold text-sm lg:text-lg leading-7 lg:leading-[32px] text-[#0a0d12]">John Lee</p>
+                <p class="font-['Quicksand'] font-semibold text-sm lg:text-lg leading-7 lg:leading-[32px] text-[#ff623e]">Creative Director at Innovate Corp</p>
+              </div>
+              <img src="https://www.figma.com/api/mcp/asset/e3cbdbb2-e0e0-4890-a85c-f3eb643ead59" alt="John Lee" class="absolute left-1/2 -translate-x-1/2 bottom-[-37px] w-[75px] h-[75px] rounded-full object-cover border-4 border-white">
+            </div>
+
+            <!-- Card 2 - Sarah Tan (Active/Highlighted) -->
+            <div class="testimonial-card testimonial-active flex-shrink-0 w-[361px] lg:w-[594px] bg-white border border-[#ff623e] rounded-2xl pt-6 pb-12 px-6 relative shadow-lg">
+              <svg class="absolute left-[27px] top-[-40px] w-20 h-20" viewBox="0 0 24 24" fill="none">
+                <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" fill="#ff623e"/>
+              </svg>
+              <div class="flex flex-col gap-3 lg:gap-3 items-center">
+                <div class="flex gap-1">
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <p class="font-['Quicksand'] font-semibold text-sm lg:text-lg leading-7 lg:leading-[32px] text-[#0a0d12] text-center">
+                  "The team delivered exactly what we needed — on time and with outstanding quality. Their attention to detail and communication were top-notch."
+                </p>
+              </div>
+              <div class="flex flex-col items-center gap-0 mt-6">
+                <p class="font-['Quicksand'] font-semibold text-sm lg:text-lg leading-7 lg:leading-[32px] text-[#0a0d12]">Sarah Tan</p>
+                <p class="font-['Quicksand'] font-semibold text-sm lg:text-lg leading-7 lg:leading-[32px] text-[#ff623e]">Product Manager at Finovate</p>
+              </div>
+              <img src="https://www.figma.com/api/mcp/asset/3caaf324-f1d2-49fa-9cae-dfc4b60ece14" alt="Sarah Tan" class="absolute left-1/2 -translate-x-1/2 bottom-[-37px] w-[75px] h-[75px] rounded-full object-cover border-4 border-white">
+            </div>
+
+            <!-- Card 3 - Emily Chen -->
+            <div class="testimonial-card flex-shrink-0 w-[361px] lg:w-[594px] bg-white border border-[#e5e5e5] rounded-2xl pt-6 pb-12 px-6 relative shadow-sm">
+              <svg class="absolute left-[27px] top-[-40px] w-20 h-20" viewBox="0 0 24 24" fill="none">
+                <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" fill="#ff623e"/>
+              </svg>
+              <div class="flex flex-col gap-3 lg:gap-3 items-center">
+                <div class="flex gap-1">
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg class="w-6 h-6" fill="#ff623e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <p class="font-['Quicksand'] font-semibold text-sm lg:text-lg leading-7 lg:leading-[32px] text-[#0a0d12] text-center">
+                  "The collaboration was seamless, and the results surpassed our expectations. Their expertise transformed our ideas into a successful product."
+                </p>
+              </div>
+              <div class="flex flex-col items-center gap-0 mt-6">
+                <p class="font-['Quicksand'] font-semibold text-sm lg:text-lg leading-7 lg:leading-[32px] text-[#0a0d12]">Emily Chen</p>
+                <p class="font-['Quicksand'] font-semibold text-sm lg:text-lg leading-7 lg:leading-[32px] text-[#ff623e]">Marketing Head at Tech Solutions</p>
+              </div>
+              <img src="https://www.figma.com/api/mcp/asset/626b600e-fc6b-47cc-a32d-784237c781ad" alt="Emily Chen" class="absolute left-1/2 -translate-x-1/2 bottom-[-37px] w-[75px] h-[75px] rounded-full object-cover border-4 border-white">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pagination Dots -->
+      <div class="flex gap-[6px]">
+        <button onclick="goToTestimonial(0)" class="testimonial-dot w-3 h-3 rounded-full bg-[#ff623e] transition-all"></button>
+        <button onclick="goToTestimonial(1)" class="testimonial-dot w-3 h-3 rounded-full bg-[#535862] transition-all"></button>
+        <button onclick="goToTestimonial(2)" class="testimonial-dot w-3 h-3 rounded-full bg-[#535862] transition-all"></button>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="px-4 lg:px-0 py-10 lg:py-20">
+      <div class="w-full mx-auto px-4 lg:max-w-[1280px] lg:px-[140px]">
+        <!-- Header -->
+        <div class="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
+          <h2 class="font-['Quicksand'] font-bold text-[28px] lg:text-[40px] leading-[38px] lg:leading-[56px] tracking-[-0.56px] lg:tracking-[-0.8px] text-[#0a0d12]">
+            Need Help? Start Here.
+          </h2>
+          <p class="font-['Quicksand'] font-medium text-sm lg:text-lg leading-7 lg:leading-[32px] text-[#666666] lg:text-right">
+            Everything you need to know — all in one place.
+          </p>
+        </div>
+
+        <!-- Divider -->
+        <div class="h-px bg-[#e5e5e5] mt-6 lg:mt-12"></div>
+
+        <!-- Content Container -->
+        <div class="mt-6 lg:mt-12 flex flex-col lg:flex-row lg:gap-[73px]">
+          <!-- FAQ Container -->
+          <div class="flex-1 flex flex-col">
+            <!-- FAQ 1 - Open by default -->
+            <div class="faq-item flex flex-col gap-4 lg:gap-4">
+              <button class="faq-question flex items-center justify-between w-full text-left" onclick="toggleFaq(this)">
+                <h3 class="font-['Quicksand'] font-bold text-lg lg:text-2xl leading-8 lg:leading-9 text-[#0a0d12]">What services do you offer?</h3>
+                <svg class="faq-icon w-6 h-6 flex-shrink-0 transition-all" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line class="line-horizontal" x1="5" y1="12" x2="19" y2="12"></line>
+                  <line class="line-vertical" x1="12" y1="5" x2="12" y2="19"></line>
+                </svg>
+              </button>
+              <div class="faq-answer max-h-96 overflow-hidden transition-all duration-300">
+                <p class="font-['Quicksand'] font-medium text-sm lg:text-xl leading-7 lg:leading-[34px] text-[#666666]">
+                  We provide custom web/app development, cloud solutions, UX/UI design, and more.
+                </p>
+              </div>
+            </div>
+
+            <div class="h-px bg-[#e5e5e5] my-6 lg:my-7"></div>
+
+            <!-- FAQ 2 -->
+            <div class="faq-item">
+              <button class="faq-question flex items-center justify-between w-full text-left" onclick="toggleFaq(this)">
+                <h3 class="font-['Quicksand'] font-bold text-lg lg:text-2xl leading-8 lg:leading-9 text-[#0a0d12] flex-1">How do I know if this is right for my business?</h3>
+                <svg class="faq-icon w-6 h-6 flex-shrink-0 transition-all" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line class="line-horizontal" x1="5" y1="12" x2="19" y2="12"></line>
+                  <line class="line-vertical" x1="12" y1="5" x2="12" y2="19"></line>
+                </svg>
+              </button>
+              <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+                <p class="font-['Quicksand'] font-medium text-sm lg:text-xl leading-7 lg:leading-[34px] text-[#666666] mt-4">
+                  Our solutions are designed for businesses of all sizes. We'll assess your needs in a free consultation to ensure the right fit.
+                </p>
+              </div>
+            </div>
+
+            <div class="h-px bg-[#e5e5e5] my-6 lg:my-7"></div>
+
+            <!-- FAQ 3 -->
+            <div class="faq-item">
+              <button class="faq-question flex items-center justify-between w-full text-left" onclick="toggleFaq(this)">
+                <h3 class="font-['Quicksand'] font-bold text-lg lg:text-2xl leading-8 lg:leading-9 text-[#0a0d12]">How much does a project cost?</h3>
+                <svg class="faq-icon w-6 h-6 flex-shrink-0 transition-all" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line class="line-horizontal" x1="5" y1="12" x2="19" y2="12"></line>
+                  <line class="line-vertical" x1="12" y1="5" x2="12" y2="19"></line>
+                </svg>
+              </button>
+              <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+                <p class="font-['Quicksand'] font-medium text-sm lg:text-xl leading-7 lg:leading-[34px] text-[#666666] mt-4">
+                  Pricing varies based on scope and complexity. Contact us for a custom quote tailored to your project needs.
+                </p>
+              </div>
+            </div>
+
+            <div class="h-px bg-[#e5e5e5] my-6 lg:my-7"></div>
+
+            <!-- FAQ 4 -->
+            <div class="faq-item">
+              <button class="faq-question flex items-center justify-between w-full text-left" onclick="toggleFaq(this)">
+                <h3 class="font-['Quicksand'] font-bold text-lg lg:text-2xl leading-8 lg:leading-9 text-[#0a0d12]">How long does it take?</h3>
+                <svg class="faq-icon w-6 h-6 flex-shrink-0 transition-all" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line class="line-horizontal" x1="5" y1="12" x2="19" y2="12"></line>
+                  <line class="line-vertical" x1="12" y1="5" x2="12" y2="19"></line>
+                </svg>
+              </button>
+              <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+                <p class="font-['Quicksand'] font-medium text-sm lg:text-xl leading-7 lg:leading-[34px] text-[#666666] mt-4">
+                  Timelines depend on project scope. Most projects range from 4-12 weeks, with regular updates throughout.
+                </p>
+              </div>
+            </div>
+
+            <div class="h-px bg-[#e5e5e5] my-6 lg:my-7"></div>
+
+            <!-- FAQ 5 -->
+            <div class="faq-item">
+              <button class="faq-question flex items-center justify-between w-full text-left" onclick="toggleFaq(this)">
+                <h3 class="font-['Quicksand'] font-bold text-lg lg:text-2xl leading-8 lg:leading-9 text-[#0a0d12]">Can I start with a small project first?</h3>
+                <svg class="faq-icon w-6 h-6 flex-shrink-0 transition-all" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line class="line-horizontal" x1="5" y1="12" x2="19" y2="12"></line>
+                  <line class="line-vertical" x1="12" y1="5" x2="12" y2="19"></line>
+                </svg>
+              </button>
+              <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+                <p class="font-['Quicksand'] font-medium text-sm lg:text-xl leading-7 lg:leading-[34px] text-[#666666] mt-4">
+                  Absolutely! We offer pilot projects and MVPs to help you test the waters before committing to larger initiatives.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA Box - Mobile: After all FAQs, Desktop: Side by side -->
+          <div class="bg-[#cc4e32] rounded-2xl p-6 flex flex-col gap-6 mt-6 lg:mt-0 lg:w-[329px] lg:flex-shrink-0 lg:self-start">
+            <div class="flex flex-col gap-1 text-white">
+              <h3 class="font-['Quicksand'] font-bold text-[28px] lg:text-4xl leading-[38px] lg:leading-[44px] tracking-[-0.56px] lg:tracking-[-0.72px]">Let's talk it through</h3>
+              <p class="font-['Quicksand'] font-semibold text-sm lg:text-lg leading-7 lg:leading-[32px]">book a free consultation with our team.</p>
+            </div>
+            <div class="w-full aspect-[1200/655] rounded-2xl overflow-hidden">
+              <img src="https://www.figma.com/api/mcp/asset/5b73fde5-983d-48b0-8d59-468e676c5d57" alt="Consultation" class="w-full h-full object-cover">
+            </div>
+            <button class="bg-white text-black font-['Quicksand'] font-bold text-base leading-[30px] tracking-[-0.32px] rounded-full h-12 flex items-center justify-center shadow-[inset_4px_4px_4px_0px_rgba(255,255,255,0.25)]">
+              Free Consultation
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="px-4 lg:px-0 py-10 lg:py-20 flex flex-col items-center">
+      <div class="w-full lg:max-w-[720px] flex flex-col gap-12 lg:gap-12">
+        <!-- Header -->
+        <div class="text-center flex flex-col gap-4 lg:gap-4">
+          <h2 class="font-['Quicksand'] font-bold text-[28px] lg:text-[40px] leading-[38px] lg:leading-[56px] tracking-[-0.56px] lg:tracking-[-0.8px] text-[#0a0d12]">
+            Ready to Start? Let's Talk.
+          </h2>
+          <p class="font-['Quicksand'] font-medium text-sm lg:text-lg leading-7 lg:leading-[32px] text-[#666666]">
+            Tell us what you need, and we'll get back to you soon.
+          </p>
+        </div>
+
+        <!-- Form -->
+        <form class="flex flex-col gap-10">
+          <div class="flex flex-col gap-5">
+            <!-- Name -->
+            <div class="flex flex-col gap-1.5">
+              <label class="font-['Quicksand'] font-bold text-sm leading-7 text-[#0a0d12]">Name</label>
+              <input type="text" placeholder="Enter your name" class="bg-white border border-[#e5e5e5] rounded-xl h-12 px-4 font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] placeholder:text-[#999999] focus:outline-none focus:border-[#ff623e]">
+            </div>
+
+            <!-- Email -->
+            <div class="flex flex-col gap-1.5">
+              <label class="font-['Quicksand'] font-bold text-sm leading-7 text-[#0a0d12]">Email</label>
+              <input type="email" placeholder="Enter your email" class="bg-white border border-[#e5e5e5] rounded-xl h-12 px-4 font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] placeholder:text-[#999999] focus:outline-none focus:border-[#ff623e]">
+            </div>
+
+            <!-- Message -->
+            <div class="flex flex-col gap-1.5">
+              <label class="font-['Quicksand'] font-bold text-sm leading-7 text-[#0a0d12]">Message</label>
+              <textarea placeholder="Enter your message" rows="5" class="bg-white border border-[#e5e5e5] rounded-xl p-4 font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] placeholder:text-[#999999] focus:outline-none focus:border-[#ff623e] resize-none lg:h-[134px]"></textarea>
+            </div>
+
+            <!-- Services -->
+            <div class="flex flex-col gap-3.5 lg:gap-3.5">
+              <label class="font-['Quicksand'] font-bold text-sm leading-7 text-[#0a0d12]">Services</label>
+
+              <!-- Services Grid - Mobile: Single column, Desktop: Two columns -->
+              <div class="flex flex-col gap-4 lg:flex-row lg:gap-[37px]">
+                <!-- Column 1 -->
+                <div class="flex flex-col gap-4">
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="web" checked class="w-5 h-5 rounded-md bg-[#ff623e] border-0 focus:ring-0 focus:ring-offset-0 appearance-none flex items-center justify-center cursor-pointer" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 20 20%27 fill=%27white%27%3E%3Cpath fill-rule=%27evenodd%27 d=%27M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z%27 clip-rule=%27evenodd%27/%3E%3C/svg%3E');">
+                    <label for="web" class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] cursor-pointer">Web Development</label>
+                  </div>
+
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="mobile" class="w-5 h-5 rounded-md border border-[#e5e5e5] bg-white focus:ring-0 focus:ring-offset-0 appearance-none cursor-pointer checked:bg-[#ff623e] checked:border-0" style="background-image: none;" onchange="this.style.backgroundImage = this.checked ? 'url(\'data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 20 20%27 fill=%27white%27%3E%3Cpath fill-rule=%27evenodd%27 d=%27M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z%27 clip-rule=%27evenodd%27/%3E%3C/svg%3E\')' : 'none'">
+                    <label for="mobile" class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] cursor-pointer">Mobile App Development</label>
+                  </div>
+
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="uiux" class="w-5 h-5 rounded-md border border-[#e5e5e5] bg-white focus:ring-0 focus:ring-offset-0 appearance-none cursor-pointer checked:bg-[#ff623e] checked:border-0" style="background-image: none;" onchange="this.style.backgroundImage = this.checked ? 'url(\'data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 20 20%27 fill=%27white%27%3E%3Cpath fill-rule=%27evenodd%27 d=%27M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z%27 clip-rule=%27evenodd%27/%3E%3C/svg%3E\')' : 'none'">
+                    <label for="uiux" class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] cursor-pointer">UI/UX Design</label>
+                  </div>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="flex flex-col gap-4">
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="cloud" class="w-5 h-5 rounded-md border border-[#e5e5e5] bg-white focus:ring-0 focus:ring-offset-0 appearance-none cursor-pointer checked:bg-[#ff623e] checked:border-0" style="background-image: none;" onchange="this.style.backgroundImage = this.checked ? 'url(\'data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 20 20%27 fill=%27white%27%3E%3Cpath fill-rule=%27evenodd%27 d=%27M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z%27 clip-rule=%27evenodd%27/%3E%3C/svg%3E\')' : 'none'">
+                    <label for="cloud" class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] cursor-pointer">Cloud Solutions</label>
+                  </div>
+
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="software" class="w-5 h-5 rounded-md border border-[#e5e5e5] bg-white focus:ring-0 focus:ring-offset-0 appearance-none cursor-pointer checked:bg-[#ff623e] checked:border-0" style="background-image: none;" onchange="this.style.backgroundImage = this.checked ? 'url(\'data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 20 20%27 fill=%27white%27%3E%3Cpath fill-rule=%27evenodd%27 d=%27M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z%27 clip-rule=%27evenodd%27/%3E%3C/svg%3E\')' : 'none'">
+                    <label for="software" class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] cursor-pointer">Software Development</label>
+                  </div>
+
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="other" class="w-5 h-5 rounded-md border border-[#e5e5e5] bg-white focus:ring-0 focus:ring-offset-0 appearance-none cursor-pointer checked:bg-[#ff623e] checked:border-0" style="background-image: none;" onchange="this.style.backgroundImage = this.checked ? 'url(\'data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 20 20%27 fill=%27white%27%3E%3Cpath fill-rule=%27evenodd%27 d=%27M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z%27 clip-rule=%27evenodd%27/%3E%3C/svg%3E\')' : 'none'">
+                    <label for="other" class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] cursor-pointer">Other</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="bg-[#ff623e] text-white font-['Quicksand'] font-bold text-sm lg:text-base leading-7 lg:leading-[30px] tracking-[-0.32px] rounded-full h-11 lg:h-12 flex items-center justify-center shadow-[inset_4px_4px_4px_0px_rgba(255,255,255,0.25)]">
+            Send
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="px-4 lg:px-0 py-6 lg:py-10">
+      <div class="w-full lg:max-w-[1280px] lg:mx-auto lg:px-[140px]">
+        <div class="bg-white border border-[#e5e5e5] rounded-3xl p-5 lg:p-10 flex flex-col gap-6 lg:gap-[60px] shadow-sm">
+          <!-- Header -->
+          <div class="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-0">
+            <!-- Title - Mobile: after logo, Desktop: first -->
+            <h2 class="font-['Quicksand'] font-bold text-[28px] lg:text-4xl leading-[38px] lg:leading-[44px] tracking-[-0.56px] lg:tracking-[-0.72px] text-[#0a0d12] order-2 lg:order-1 lg:w-[281px]">
+              LET'S DISCUSS YOUR IDEAS
+            </h2>
+
+            <!-- Logo - Mobile: first, Desktop: last -->
+            <div class="flex gap-2 items-center order-1 lg:order-2">
+              <div class="w-[29.588px] h-[32.462px] relative">
+                <svg viewBox="0 0 30 33" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                  <path d="M0 0H19.6V25.4H0V0Z" fill="#ff623e"/>
+                  <path d="M10 7.1H29.6V32.5H10V7.1Z" fill="#ff623e"/>
+                </svg>
+              </div>
+              <span class="text-[21.19px] lg:text-2xl font-semibold font-['Outfit'] leading-[31.787px] lg:leading-9 text-black">Your Logo</span>
+            </div>
+          </div>
+
+          <!-- Divider -->
+          <div class="h-px bg-[#e5e5e5]"></div>
+
+          <!-- Footer -->
+          <div class="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between lg:gap-0">
+            <!-- Navigation -->
+            <nav class="flex flex-col gap-2 lg:flex-row lg:gap-0">
+              <a href="#" class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] py-2 lg:px-4 lg:py-2 lg:rounded-full lg:hover:bg-black/10 lg:transition-colors">About</a>
+              <a href="#" class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] py-2 lg:px-4 lg:py-2 lg:rounded-full lg:hover:bg-black/10 lg:transition-colors">Service</a>
+              <a href="#" class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] py-2 lg:px-4 lg:py-2 lg:rounded-full lg:hover:bg-black/10 lg:transition-colors">Projects</a>
+              <a href="#" class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] py-2 lg:px-4 lg:py-2 lg:rounded-full lg:hover:bg-black/10 lg:transition-colors">Testimonials</a>
+              <a href="#" class="font-['Quicksand'] font-medium text-sm lg:text-base leading-7 lg:leading-[30px] text-[#0a0d12] py-2 lg:px-4 lg:py-2 lg:rounded-full lg:hover:bg-black/10 lg:transition-colors">FAQ</a>
+            </nav>
+
+            <!-- Social Media -->
+            <div class="flex gap-4">
+              <a href="#" class="w-10 h-10 border border-[#e5e5e5] rounded-full flex items-center justify-center hover:border-[#ff623e] transition-colors">
+                <svg class="w-4 h-4" fill="#0a0d12" viewBox="0 0 24 24">
+                  <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/>
+                </svg>
+              </a>
+              <a href="#" class="w-10 h-10 border border-[#e5e5e5] rounded-full flex items-center justify-center hover:border-[#ff623e] transition-colors">
+                <svg class="w-4 h-4" fill="#0a0d12" viewBox="0 0 24 24">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+              </a>
+              <a href="#" class="w-10 h-10 border border-[#e5e5e5] rounded-full flex items-center justify-center hover:border-[#ff623e] transition-colors">
+                <svg class="w-4 h-4" fill="#0a0d12" viewBox="0 0 24 24">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+              </a>
+              <a href="#" class="w-10 h-10 border border-[#e5e5e5] rounded-full flex items-center justify-center hover:border-[#ff623e] transition-colors">
+                <svg class="w-4 h-4" fill="#0a0d12" viewBox="0 0 24 24">
+                  <path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <style>
+      .faq-question {
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        outline: none;
+      }
+      .faq-question:hover h3 {
+        color: #ff623e;
+      }
+    </style>
+
+    <script>
+      function toggleFaq(button) {
+        const faqItem = button.parentElement;
+        const answer = faqItem.querySelector('.faq-answer');
+        const verticalLine = button.querySelector('.line-vertical');
+
+        // Check if currently open
+        const isOpen = answer.style.maxHeight && answer.style.maxHeight !== '0px';
+
+        if (isOpen) {
+          // Close - show plus (+)
+          answer.style.maxHeight = '0px';
+          verticalLine.style.opacity = '1';
+        } else {
+          // Open - show minus (-)
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+          verticalLine.style.opacity = '0';
+        }
+      }
+
+      // Initialize first FAQ as open
+      window.addEventListener('DOMContentLoaded', function() {
+        const firstFaq = document.querySelector('.faq-item .faq-question');
+        const firstAnswer = document.querySelector('.faq-item .faq-answer');
+        const firstVerticalLine = firstFaq.querySelector('.line-vertical');
+
+        if (firstAnswer) {
+          firstAnswer.style.maxHeight = firstAnswer.scrollHeight + 'px';
+          firstVerticalLine.style.opacity = '0'; // Hide vertical line = minus
+        }
+      });
+
+      // Our Process accordion toggle
+      function toggleProcess(button) {
+        const content = button.querySelector('.process-content');
+        const icon = button.querySelector('.process-icon');
+
+        // Check if currently open
+        const isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+
+        if (isOpen) {
+          // Close - chevron points down
+          content.style.maxHeight = '0px';
+          icon.classList.add('rotate-180');
+        } else {
+          // Open - chevron points up
+          content.style.maxHeight = content.scrollHeight + 'px';
+          icon.classList.remove('rotate-180');
+        }
+      }
+
+      // Mobile menu functions
+      function openMenu() {
+        const menu = document.getElementById('mobileMenu');
+        menu.classList.remove('hidden');
+        document.body.style.overflow = 'hidden'; // Prevent scrolling
+      }
+
+      function closeMenu() {
+        const menu = document.getElementById('mobileMenu');
+        menu.classList.add('hidden');
+        document.body.style.overflow = 'auto'; // Restore scrolling
+      }
+
+      // Industry tab switcher
+      function switchIndustry(industry) {
+        // Hide all content
+        const allContents = document.querySelectorAll('.industry-content');
+        allContents.forEach(content => {
+          content.classList.add('hidden');
+        });
+
+        // Show selected content
+        const selectedContent = document.querySelector(`.industry-content[data-industry="${industry}"]`);
+        if (selectedContent) {
+          selectedContent.classList.remove('hidden');
+        }
+
+        // Reset all tabs
+        const allTabs = document.querySelectorAll('.industry-tab');
+        allTabs.forEach(tab => {
+          const indicator = tab.querySelector('.industry-indicator');
+          const label = tab.querySelector('.industry-label');
+          indicator.classList.remove('bg-[#ff623e]');
+          indicator.classList.add('bg-[#535862]');
+          label.classList.remove('text-[#0a0d12]');
+          label.classList.add('text-[#535862]');
+        });
+
+        // Activate selected tab
+        const selectedTab = document.querySelector(`.industry-tab[data-industry="${industry}"]`);
+        if (selectedTab) {
+          const indicator = selectedTab.querySelector('.industry-indicator');
+          const label = selectedTab.querySelector('.industry-label');
+          indicator.classList.remove('bg-[#535862]');
+          indicator.classList.add('bg-[#ff623e]');
+          label.classList.remove('text-[#535862]');
+          label.classList.add('text-[#0a0d12]');
+        }
+      }
+
+      // Testimonial Carousel
+      let currentTestimonialIndex = 1; // Start at middle card (Sarah Tan - index 1)
+      const totalTestimonials = 3;
+
+      function updateTestimonialCarousel() {
+        const carousel = document.getElementById('testimonialCarousel');
+        const cards = document.querySelectorAll('.testimonial-card');
+        const dots = document.querySelectorAll('.testimonial-dot');
+        const isMobile = window.innerWidth < 1024;
+        const cardWidth = isMobile ? 361 : 594;
+        const gap = 20;
+
+        // Calculate offset to center current card
+        let offset;
+        if (isMobile) {
+          // Mobile: center the active card
+          offset = -(currentTestimonialIndex * (cardWidth + gap)) + (window.innerWidth / 2) - (cardWidth / 2);
+        } else {
+          // Desktop: show current card in center with partial cards on sides
+          offset = -(currentTestimonialIndex * (cardWidth + gap)) + (window.innerWidth / 2) - (cardWidth / 2);
+        }
+
+        carousel.style.transform = `translateX(${offset}px)`;
+
+        // Update active card border
+        cards.forEach((card, index) => {
+          if (index === currentTestimonialIndex) {
+            card.classList.remove('border-[#e5e5e5]');
+            card.classList.add('border-[#ff623e]', 'testimonial-active');
+          } else {
+            card.classList.remove('border-[#ff623e]', 'testimonial-active');
+            card.classList.add('border-[#e5e5e5]');
+          }
+        });
+
+        // Update dots
+        dots.forEach((dot, index) => {
+          if (index === currentTestimonialIndex) {
+            dot.classList.remove('bg-[#535862]');
+            dot.classList.add('bg-[#ff623e]');
+          } else {
+            dot.classList.remove('bg-[#ff623e]');
+            dot.classList.add('bg-[#535862]');
+          }
+        });
+      }
+
+      function goToTestimonial(index) {
+        currentTestimonialIndex = index;
+        updateTestimonialCarousel();
+      }
+
+      function nextTestimonial() {
+        currentTestimonialIndex = (currentTestimonialIndex + 1) % totalTestimonials;
+        updateTestimonialCarousel();
+      }
+
+      function previousTestimonial() {
+        currentTestimonialIndex = (currentTestimonialIndex - 1 + totalTestimonials) % totalTestimonials;
+        updateTestimonialCarousel();
+      }
+
+      // Touch/Swipe and Mouse Drag support
+      let startX = 0;
+      let endX = 0;
+      let isDragging = false;
+      let startDragX = 0;
+      let currentTranslate = 0;
+      let prevTranslate = 0;
+
+      // Touch handlers
+      function handleTouchStart(e) {
+        startX = e.changedTouches[0].screenX;
+        isDragging = true;
+      }
+
+      function handleTouchMove(e) {
+        if (!isDragging) return;
+        const currentX = e.changedTouches[0].screenX;
+        const diff = currentX - startX;
+
+        const carousel = document.getElementById('testimonialCarousel');
+        const isMobile = window.innerWidth < 1024;
+        const cardWidth = isMobile ? 361 : 594;
+        const gap = 20;
+        const baseOffset = -(currentTestimonialIndex * (cardWidth + gap)) + (window.innerWidth / 2) - (cardWidth / 2);
+
+        carousel.style.transform = `translateX(${baseOffset + diff}px)`;
+      }
+
+      function handleTouchEnd(e) {
+        if (!isDragging) return;
+        endX = e.changedTouches[0].screenX;
+        isDragging = false;
+        handleSwipe();
+      }
+
+      // Mouse handlers
+      function handleMouseDown(e) {
+        startX = e.clientX;
+        isDragging = true;
+        const carousel = document.getElementById('testimonialCarousel');
+        carousel.style.cursor = 'grabbing';
+        carousel.style.userSelect = 'none';
+      }
+
+      function handleMouseMove(e) {
+        if (!isDragging) return;
+        e.preventDefault();
+        const currentX = e.clientX;
+        const diff = currentX - startX;
+
+        const carousel = document.getElementById('testimonialCarousel');
+        const isMobile = window.innerWidth < 1024;
+        const cardWidth = isMobile ? 361 : 594;
+        const gap = 20;
+        const baseOffset = -(currentTestimonialIndex * (cardWidth + gap)) + (window.innerWidth / 2) - (cardWidth / 2);
+
+        carousel.style.transform = `translateX(${baseOffset + diff}px)`;
+      }
+
+      function handleMouseUp(e) {
+        if (!isDragging) return;
+        endX = e.clientX;
+        isDragging = false;
+        const carousel = document.getElementById('testimonialCarousel');
+        carousel.style.cursor = 'grab';
+        carousel.style.userSelect = 'auto';
+        handleSwipe();
+      }
+
+      function handleMouseLeave(e) {
+        if (!isDragging) return;
+        endX = e.clientX;
+        isDragging = false;
+        const carousel = document.getElementById('testimonialCarousel');
+        carousel.style.cursor = 'grab';
+        carousel.style.userSelect = 'auto';
+        handleSwipe();
+      }
+
+      function handleSwipe() {
+        const swipeThreshold = 50;
+        if (startX - endX > swipeThreshold) {
+          // Swiped left
+          nextTestimonial();
+        } else if (endX - startX > swipeThreshold) {
+          // Swiped right
+          previousTestimonial();
+        } else {
+          // No swipe, return to original position
+          updateTestimonialCarousel();
+        }
+      }
+
+      // Initialize carousel on load
+      window.addEventListener('DOMContentLoaded', () => {
+        updateTestimonialCarousel();
+
+        const carousel = document.getElementById('testimonialCarousel');
+        if (carousel) {
+          // Set cursor style
+          carousel.style.cursor = 'grab';
+
+          // Touch events
+          carousel.addEventListener('touchstart', handleTouchStart);
+          carousel.addEventListener('touchmove', handleTouchMove);
+          carousel.addEventListener('touchend', handleTouchEnd);
+
+          // Mouse events
+          carousel.addEventListener('mousedown', handleMouseDown);
+          carousel.addEventListener('mousemove', handleMouseMove);
+          carousel.addEventListener('mouseup', handleMouseUp);
+          carousel.addEventListener('mouseleave', handleMouseLeave);
+        }
+      });
+
+      // Update on resize
+      window.addEventListener('resize', updateTestimonialCarousel);
+    </script>
+
+  </body>
+</html>
